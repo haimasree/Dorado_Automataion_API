@@ -16,3 +16,5 @@ test/
 
 dorado_workflow/data/references/ZebraFish/
 dorado_workflow/r_analysis/.Rproj.user/
+
+env/

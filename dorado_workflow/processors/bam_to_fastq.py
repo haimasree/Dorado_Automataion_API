@@ -13,7 +13,7 @@ import os
 import shlex
 import subprocess
 
-from processors.base import ProcessorBase, ProcessorResult, WorkflowContext
+from dorado_workflow.processors.base import ProcessorBase, ProcessorResult, WorkflowContext
 
 
 class BamToFastqProcessor(ProcessorBase):

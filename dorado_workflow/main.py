@@ -27,13 +27,13 @@ from pathlib import Path
 from typing import Optional, Callable
 
 # Import workflow components
-from operators.workflow_operator import WorkflowOperator
-from processors.base import WorkflowContext
-from managers.config_manager import ConfigManager
-from managers.path_manager import PathManager
-from managers.barcode_manager import BarcodeManager
-from utils.logger import WorkflowLogger
-from utils.command_executor import CommandExecutor
+from dorado_workflow.operators.workflow_operator import WorkflowOperator
+from dorado_workflow.processors.base import WorkflowContext
+from dorado_workflow.managers.config_manager import ConfigManager
+from dorado_workflow.managers.path_manager import PathManager
+from dorado_workflow.managers.barcode_manager import BarcodeManager
+from dorado_workflow.utils.logger import WorkflowLogger
+from dorado_workflow.utils.command_executor import CommandExecutor
 
 
 def setup_context(
